@@ -1,0 +1,27 @@
+{
+  "businessName": "안푸-플렌케이식담당",
+  "address": "14A THAO DIEN\nAN PHU O\n028-3519-0171",
+  "date": "2017-12-15",
+  "time": "13:09:32",
+  "totalAmount": 749000,
+  "items": [
+    {
+      "description": "김치찌게 (Canh Kim Chi)",
+      "quantity": 1,
+      "price": 150000
+    },
+    {
+      "description": "뚝배기설렁탕 (Seolleongtang)",
+      "quantity": 3,
+      "price": 450000
+    },
+    {
+      "description": "물냉면+갈비(Mi lanh nuoc galbi)",
+      "quantity": 1,
+      "price": 149000
+    }
+  ],
+  "paymentMethod": "수기신용카드결제 (Manual Credit Card Payment)",
+  "receiptNumber": "20171215-10012",
+  "taxAmount": 0
+}
